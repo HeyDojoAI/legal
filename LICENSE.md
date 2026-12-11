@@ -1,14 +1,14 @@
 # HeyDojo™ / Dojo Workspace™ – Beta Developer Tool License
 
-Last Updated: November 16, 2026
+Last Updated: December 11, 2026
 
 Copyright © 2006–2026 HeyDojo AI  
 All rights reserved.  
-HeyDojo™, Dojo Workspace™, Dojo Solo, and Dojo Duo are trademarks of HeyDojo AI
+HeyDojo™ and Dojo Workspace™ are trademarks of HeyDojo AI.
 
 ## IMPORTANT NOTICE: BETA SOFTWARE
 
-Dojo Workspace™ (the "Software") is pre-release software provided for evaluation and feedback. This includes the Software itself, its subprocesses, bundled components, integrations, and beta or preview configurations of HeyDojo™, the umbrella brand, and Dojo Workspace™, the desktop application. Dojo Solo is the one-lane mode of Dojo Workspace™. Dojo Duo is the two-lane, side-by-side mode of Dojo Workspace™, including workflows such as peer review, comparison, and parallel AI assistance. By launching or using this software, you agree to the following terms.
+Dojo Workspace™ (the "Software") is pre-release software provided for evaluation and feedback. This includes the Software itself, its subprocesses, bundled components, integrations, and beta or preview configurations of HeyDojo™, the umbrella brand, and Dojo Workspace™, the desktop application. Dojo Solo and Dojo Duo are the one-lane and two-lane modes of Dojo Workspace™, respectively. Dojo Duo supports side-by-side workflows such as peer review, comparison, and parallel AI assistance. By launching or using this software, you agree to the following terms.
 
 ---
 

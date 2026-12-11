@@ -1,6 +1,6 @@
 # HeyDojo AI Terms of Service
 
-**Last Updated: November 16, 2026**
+**Last Updated: December 11, 2026**
 
 ---
 
@@ -24,7 +24,7 @@ CERTAIN FEATURES OF THE SERVICES OR SITE MAY BE SUBJECT TO ADDITIONAL GUIDELINES
 
 ## 2. Developer and Creator Tool
 
-The Product is a developer productivity and experimentation tool intended for human-supervised workflows and not for production use. The Services are designed for technical users who understand the risks associated with AI-assisted software development tools. USE AT YOUR OWN RISK.
+Dojo Workspace™ is an AI associate for software work, research, multimedia, and automation. The Product is intended for human-supervised productivity and experimentation, not for production use. The Services are designed for users who understand the risks of AI-assisted tools. USE AT YOUR OWN RISK.
 
 The Product is comparable to a terminal, code editor, or automation framework. It provides AI-assisted capabilities but does not replace human review, testing, or operational safeguards.
 
@@ -48,7 +48,7 @@ You acknowledge that:
 
 ## 3. AI Agent (Dojo Workspace™) and LLM Provider Responsibility
 
-The Product includes AI coding-agent functionality marketed under the HeyDojo™ umbrella. Dojo Workspace™ is the desktop application of HeyDojo™. Dojo Solo is the one-lane mode of Dojo Workspace™. Dojo Duo is the two-lane, side-by-side mode of Dojo Workspace™, including workflows such as peer review, comparison, and parallel AI assistance. Dojo Workspace™ and its agents communicate with configured large language models (LLMs). In Dojo Duo, each Dojo lane may independently send, receive, and process your instructions, prompts, code context, file contents, terminal output, and other content you choose to expose through the Services. HeyDojo AI may also offer optional LLM access plans where API usage is provided through HeyDojo AI's infrastructure. Regardless of how LLM access is obtained, the following terms apply.
+Dojo Workspace™ is the desktop application of HeyDojo™. Dojo Solo and Dojo Duo are its one-lane and two-lane modes, respectively. Dojo Duo supports side-by-side workflows such as peer review, comparison, and parallel AI assistance. Dojo Workspace™ and its agents communicate with configured large language models (LLMs). In Dojo Duo, each Dojo lane may independently send, receive, and process your instructions, prompts, code context, file contents, terminal output, and other content you choose to expose through the Services. HeyDojo AI may also offer optional LLM access plans where API usage is provided through HeyDojo AI's infrastructure. Regardless of how LLM access is obtained, the following terms apply.
 
 **AI is inherently unpredictable.** Dojo Workspace™ is bound to the behavior, limitations, and privacy practices of the configured LLMs it communicates with. LLM-generated output may be inaccurate, incomplete, inappropriate, or destructive. AI output may contain errors, hallucinations, security vulnerabilities, intellectual property infringement, open-source license contamination, personally identifiable information, or unintended behaviors. Dojo Solo and Dojo Duo may execute commands, create and modify files, install packages, and perform system-level actions based on AI-generated instructions. These actions carry real risk including data loss, security exposure, and system damage.
 
@@ -66,8 +66,7 @@ You acknowledge and agree that:
 - Dojo Workspace™ and its agents communicate with the configured LLMs; all prompts, code context, file contents, terminal output, and similar content exposed to Dojo Workspace™ may be transmitted directly from your device to the LLM provider you configure or to the provider used by your HeyDojo AI LLM access plan
 - HeyDojo AI is not responsible for the privacy practices, data handling, retention, model behavior, service availability, or policy decisions of third-party LLM providers
 - HeyDojo™ is the umbrella brand of HeyDojo AI and the public site at heydojo.ai; Dojo Workspace™ is the desktop application of HeyDojo™
-- Dojo Solo is the one-lane mode of Dojo Workspace™
-- Dojo Duo is the two-lane, side-by-side mode of Dojo Workspace™, used for workflows such as peer review, comparison, and parallel AI assistance
+- Dojo Solo and Dojo Duo are the one-lane and two-lane modes of Dojo Workspace™, respectively; Dojo Duo supports side-by-side peer review, comparison, and parallel AI assistance
 - Each Dojo lane may independently process the content and instructions you provide to that lane
 - When using your own API key, HeyDojo AI does not intermediate, inspect, filter, or store any traffic between your device and LLM providers
 - When using a HeyDojo AI-provided LLM access plan, request metadata may be processed for billing, but prompt and response content is not logged or stored by HeyDojo AI
@@ -372,8 +371,6 @@ These Terms constitute the entire agreement. If any provision is unenforceable, 
 
 ## 32. Contact Information
 
-HeyDojo AI
-133 Weber St. N. Suite 3-204
-Waterloo, ON N2J 3G9, Canada
+**Mailing address:** HeyDojo, Inc., 1401 Lavaca St STE 82689, Austin, TX 78701, United States
 
 Email: [legal@heydojo.ai](mailto:legal@heydojo.ai)
