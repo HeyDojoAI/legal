@@ -1,6 +1,6 @@
 # HeyDojo AI Security Policy
 
-**Last Updated: November 16, 2026**
+**Last Updated: December 11, 2026**
 
 ---
 
@@ -147,8 +147,7 @@ When using third-party services:
 - All credentials (API keys, bot tokens, chat IDs) are stored locally only
 - HeyDojo AI has no access to external credentials or traffic when you use your own API keys, including traffic to image, video, voice, audio, and transcription providers
 - HeyDojo™ is the umbrella brand of HeyDojo AI and the public site at heydojo.ai; Dojo Workspace™ is the desktop application of HeyDojo™
-- Dojo Solo is the one-lane mode of Dojo Workspace™
-- Dojo Duo is the two-lane, side-by-side mode of Dojo Workspace™, used for workflows such as peer review, comparison, and parallel AI assistance
+- Dojo Solo and Dojo Duo are the one-lane and two-lane modes of Dojo Workspace™, respectively; Dojo Duo supports side-by-side peer review, comparison, and parallel AI assistance
 - Each Dojo lane may independently process instructions and content you provide to that lane
 - When using a HeyDojo AI-provided LLM access plan, request metadata may be processed for billing, including Dojo lane-level usage needed to apply plan limits, but prompt and response content is not logged or stored
 - External data sent to configured LLM, image, video, voice, audio, and transcription providers is governed by those providers' own privacy, retention, training, and security policies, and HeyDojo AI is not responsible for those policies or practices
@@ -218,11 +217,7 @@ The English version of this document is the only legally binding version. Any tr
 **Security Contact**
 Email: [security@heydojo.ai](mailto:security@heydojo.ai)
 
-**Corporate Address**
-HeyDojo AI
-133 Weber St. N. Suite 3-204
-Waterloo, ON N2J 3G9
-Canada
+**Mailing address:** HeyDojo, Inc., 1401 Lavaca St STE 82689, Austin, TX 78701, United States
 
 **Legal Contact**
 Email: [legal@heydojo.ai](mailto:legal@heydojo.ai)

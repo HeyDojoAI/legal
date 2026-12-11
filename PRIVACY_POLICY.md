@@ -1,6 +1,6 @@
 # HeyDojo AI Privacy Policy
 
-**Last Updated: November 16, 2026**
+**Last Updated: December 11, 2026**
 **Effective Date: August 21, 2026 at 11:17 PM UTC**
 
 ---
@@ -347,9 +347,6 @@ The English version of this document is the only legally binding version. Any tr
 
 ## 20. Contact Information
 
-HeyDojo AI
-133 Weber St. N. Suite 3-204
-Waterloo, ON N2J 3G9
-Canada
+**Mailing address:** HeyDojo, Inc., 1401 Lavaca St STE 82689, Austin, TX 78701, United States
 
 Email: **[privacy@heydojo.ai](mailto:privacy@heydojo.ai)**
